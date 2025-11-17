@@ -5,8 +5,8 @@
   "main": "./public/assets/scripts/choices.js",
   "types": "./types/index.d.ts",
   "scripts": {
-    "start": "run-p js:watch css:watch",
-    "build": "run-p js:build css:build",
+    "start": "node init && run-p js:watch css:watch",
+    "build": "node init && run-p js:build css:build",
     "lint": "run-p lint:js lint:scss",
     "lint:js": "eslint src/scripts/**/*.ts",
     "lint:scss": "stylelint src/**/*.scss",
